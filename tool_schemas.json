@@ -1,0 +1,18 @@
+{
+  "name": "updateDeliveryAddress",
+  "description": "Updates the delivery address for a shipment. Use this when the user wants to change where their package will be delivered. Requires both the tracking number and the new address.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "trackingNumber": {
+        "type": "string",
+        "description": "The tracking number of the shipment (e.g., '123', 'ABC-123')"
+      },
+      "newAddress": {
+        "type": "string",
+        "description": "The complete new delivery address provided by the user"
+      }
+    },
+    "required": ["trackingNumber", "newAddress"]
+  }
+}
